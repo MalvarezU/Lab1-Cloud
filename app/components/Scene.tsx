@@ -23,7 +23,7 @@ function TextSign() {
         anchorY="middle"
         position={[0, 0, 0.01]}
       >
-        Mi primer despliegue
+        Laboratorio 1 - Cloud Computing 🚀
         <meshStandardMaterial color="#4f46e5" metalness={0.3} roughness={0.4} />
       </Text>
       <Text
@@ -34,7 +34,7 @@ function TextSign() {
         position={[0, 0, -0.01]}
         rotation={[0, Math.PI, 0]}
       >
-        Mi primer despliegue
+        Laboratorio 1 - Cloud Computing 🚀
         <meshStandardMaterial color="#4f46e5" metalness={0.3} roughness={0.4} />
       </Text>
     </group>
